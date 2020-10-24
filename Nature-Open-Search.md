@@ -19,3 +19,17 @@ https://github.com/dewitt/opensearch/blob/master/opensearch-1-1-draft-6.md
 
 # Usage
 Base URL http://www.nature.com/opensearch/request
+
+## Operations
+
+### Explain
+The Explain operation allows a client to retrieve a description of the facilities available at an SRU server.
+
+[Further info](https://www.loc.gov/standards/sru/explain/)
+### searchRetrieve
+
+The searchRetrieve operation is the main operation in SRU. It allows the client to submit a search and retrieve request for matching records from the server.
+
+View the parameters [here](https://www.loc.gov/standards/sru/sru-1-2.html)
+
+## Scan
