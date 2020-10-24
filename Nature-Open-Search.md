@@ -7,5 +7,15 @@ The service is queryable using CQL, the Contextual Query Language, or simple key
 
 Results to queries are presented using the PAM (PRISM Aggregator Message) XML schema and are embedded within an SRU XML document. Alternately the SRU 2.0 parameter 'httpAccept' can be used to specify a media type for the result set.
 
-Base URL
-http://www.nature.com/opensearch/request
+[Live Demo](https://www.nature.com/opensearch/request?)
+
+# SRU 
+SRU- Search/Retrieve via URL - is a standard XML-based protocol for search queries, utilizing CQL - Contextual Query Language - a standard syntax for representing queries.
+
+http://www.loc.gov/standards/sru/
+
+# Open Search
+https://github.com/dewitt/opensearch/blob/master/opensearch-1-1-draft-6.md
+
+# Usage
+Base URL http://www.nature.com/opensearch/request
